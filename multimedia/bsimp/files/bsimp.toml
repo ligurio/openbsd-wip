@@ -1,0 +1,16 @@
+# Bsimp configuration file.
+#
+# See https://github.com/akrylysov/bsimp#configuring for details.
+
+[s3]
+region = "us-east-1"
+# endpoint = "https://s3.us-east-1.amazonaws.com"
+bucket = "music"
+# base_prefix = "music/"
+# request_presign_expiry = "2h"
+# force_path_style = false
+
+[s3.credentials]
+id = "ACCESS_KEY_ID"
+secret = "__SECRET_4__"
+# token = ""

@@ -1,0 +1,15 @@
+@newgroup _bsimp:908
+@newuser _bsimp:908:_bsimp::bsimp daemon:${LOCALSTATEDIR}/bsimp:/sbin/nologin
+@rcscript ${RCDIR}/bsimp
+@bin bin/bsimp
+share/doc/pkg-readmes/${PKGSTEM}
+share/examples/bsimp/
+@sample ${SYSCONFDIR}/bsimp/
+share/examples/bsimp/bsimp.toml
+@mode 640
+@owner root
+@group _bsimp
+@sample ${SYSCONFDIR}/bsimp/bsimp.toml
+@mode
+@owner
+@group

@@ -1,0 +1,8 @@
+Bsimp is a minimalistic S3-backed audio library.  It lets you play audio
+files from an S3 bucket with any arbitrary directory structure and works
+with AWS S3 or any S3 API compatible storage such as DigitalOcean Spaces,
+Backblaze B2, Cloudflare R2 or MinIO.
+
+The web interface provides a directory browser, an audio player, cover
+art support and a responsive design.  Bsimp is stateless and requires no
+database; static files and templates are embedded in the binary.

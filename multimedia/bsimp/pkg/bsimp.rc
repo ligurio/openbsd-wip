@@ -1,0 +1,15 @@
+#!/bin/ksh
+
+daemon="${TRUEPREFIX}/bin/bsimp"
+daemon_flags="-config ${SYSCONFDIR}/bsimp/bsimp.toml -http 127.0.0.1:8080"
+daemon_user="_bsimp"
+daemon_execdir="/"
+daemon_logger="daemon.info"
+
+. /etc/rc.d/rc.subr
+
+pexp="${daemon} .*"
+rc_bg=YES
+rc_reload=NO
+
+rc_cmd $1

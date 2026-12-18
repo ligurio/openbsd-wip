@@ -28,6 +28,8 @@ echo '724 _tarantool	_tarantool	databases/tarantool' | \
 	sudo tee -a /usr/ports/infrastructure/db/user.list
 echo '906 _go2rtc		_go2rtc		multimedia/go2rtc' | \
 	sudo tee -a /usr/ports/infrastructure/db/user.list
+echo '908 _bsimp		_bsimp		multimedia/bsimp' | \
+	sudo tee -a /usr/ports/infrastructure/db/user.list
 echo "PORTSDIR_PATH=/usr/ports:${ROOT}" | sudo tee -a /etc/mk.conf
 # The VM image may ship dependency packages newer than the release ports
 # tree (stable package updates), which makes the WANTLIB version cross-check

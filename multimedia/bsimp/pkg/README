@@ -1,0 +1,21 @@
++-----------------------------------------------------------------------
+| Running bsimp
++-----------------------------------------------------------------------
+
+bsimp is configured in ${SYSCONFDIR}/bsimp/bsimp.toml.  An example
+configuration is installed there by the package.  Set the S3 region,
+bucket and credentials (and optionally an endpoint, base prefix or
+force_path_style for non-AWS S3 compatible storage).
+
+Enable and start the service with:
+
+	# rcctl enable bsimp
+	# rcctl start bsimp
+
+The daemon runs as the _bsimp user and listens on 127.0.0.1:8080 by
+default.  The listening address can be changed with the -http flag in
+/etc/rc.d/bsimp.
+
+bsimp does not implement authentication or rate limiting.  Do not expose
+it directly to the Internet; put it behind a web server such as relayd(8)
+or httpd(8) providing HTTPS, authentication and rate limiting.

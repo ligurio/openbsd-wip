@@ -1,0 +1,37 @@
++-----------------------------------------------------------------------
+| Running Etherpad Go
++-----------------------------------------------------------------------
+
+Etherpad-Go is configured in ${SYSCONFDIR}/etherpad-go/settings.json.
+The example configuration listens on 127.0.0.1:9001 and stores its
+SQLite database in ${LOCALSTATEDIR}/etherpad/etherpad.db.  The
+configuration file is owned by the _etherpad user so that the admin
+interface can change it; restart the service after editing it.
+
+Enable and start the service:
+
+	# rcctl enable etherpad_go
+	# rcctl start etherpad_go
+
+Create the first administrator.  The command prints a one-time password;
+log in with it at http://localhost:9001/admin/ and change it:
+
+	# doas -u _etherpad env \
+	    ETHERPAD_SETTINGS_FILE=${SYSCONFDIR}/etherpad-go/settings.json \
+	    etherpad-go admin create admin
+
+The daemon runs as the _etherpad user and listens on localhost only by
+default.  To make it reachable from other hosts, put a reverse proxy in
+front of it (enable "trustProxy" when the proxy forwards the original
+Host or prefix headers) or change "ip" in settings.json.  If the public
+address is not http://localhost:9001, update "sso.issuer" and the client
+redirect_uris in settings.json to match it.
+
+Self-update is disabled in the example configuration ("updates.tier":
+"off"); update the package with pkg_add(1) instead.
+
+Draft package note: the v0.7.0 source release does not include the
+generated frontend bundles (assets/js and assets/css/build).  Until they
+are supplied by upstream (see
+https://github.com/ether/etherpad-go/issues/602), the pad and admin pages
+are served without their JavaScript and CSS.

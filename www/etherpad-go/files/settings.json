@@ -1,0 +1,35 @@
+{
+  "title": "Etherpad",
+  "ip": "127.0.0.1",
+  "port": "9001",
+  "dbType": "sqlite",
+  "dbSettings": {
+    "filename": "/var/etherpad/etherpad.db"
+  },
+  "authenticationMethod": "sso",
+  "sso": {
+    "issuer": "http://localhost:9001",
+    "clients": [
+      {
+        "type": "admin",
+        "client_id": "admin_client",
+        "client_secret": "admin",
+        "grant_types": ["authorization_code"],
+        "response_types": ["code"],
+        "redirect_uris": ["http://localhost:9001/admin/"]
+      },
+      {
+        "type": "user",
+        "client_id": "user_client",
+        "client_secret": "user",
+        "grant_types": ["authorization_code"],
+        "response_types": ["code"],
+        "redirect_uris": ["http://localhost:9001/"]
+      }
+    ]
+  },
+  "updates": {
+    "tier": "off",
+    "stateFile": "/var/etherpad/update-state.json"
+  }
+}

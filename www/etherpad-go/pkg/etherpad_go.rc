@@ -1,0 +1,24 @@
+#!/bin/ksh
+
+daemon="${TRUEPREFIX}/bin/etherpad-go"
+daemon_flags=""
+daemon_user="_etherpad"
+daemon_execdir="${LOCALSTATEDIR}/etherpad"
+daemon_logger="daemon.info"
+
+export ETHERPAD_SETTINGS_FILE="${SYSCONFDIR}/etherpad-go/settings.json"
+export ETHERPAD_SETTINGS_PATH="${LOCALSTATEDIR}/etherpad"
+
+. /etc/rc.d/rc.subr
+
+rc_bg=YES
+rc_reload=NO
+
+pexp="${daemon}"
+
+rc_pre() {
+	/usr/bin/install -d -o _etherpad -g _etherpad -m 0750 \
+		${LOCALSTATEDIR}/etherpad
+}
+
+rc_cmd $1

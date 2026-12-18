@@ -1,0 +1,9 @@
+Index: lib/updater/diskfree_unix.go
+--- lib/updater/diskfree_unix.go.orig
++++ lib/updater/diskfree_unix.go
+@@ -1,4 +1,4 @@
+-//go:build unix
++//go:build unix && !openbsd
+ 
+ package updater
+ 

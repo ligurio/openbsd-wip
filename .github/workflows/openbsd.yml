@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  OPENBSD_VERSIONS: '7.9'
+  OPENBSD_VERSIONS: '8.0'
   OPENBSD_ARCHITECTURES: 'x86-64'
   # Extra packages needed to build specific ports, keyed by <category>/<port>.
   # They are expanded into changed-ports.txt (port<TAB>packages) and installed
@@ -96,7 +96,7 @@ jobs:
 
       - if: matrix.version != ''
         name: Start OpenBSD VM
-        uses: cross-platform-actions/action@v1.6.0
+        uses: cross-platform-actions/action@v1.8.0
         with:
           operating_system: openbsd
           version: ${{ matrix.version }}

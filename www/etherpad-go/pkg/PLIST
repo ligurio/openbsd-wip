@@ -1,0 +1,23 @@
+@newgroup _etherpad:907
+@newuser _etherpad:907:_etherpad::Etherpad account:${LOCALSTATEDIR}/etherpad:/sbin/nologin
+@rcscript ${RCDIR}/etherpad_go
+@mode 750
+@owner _etherpad
+@group _etherpad
+@sample ${LOCALSTATEDIR}/etherpad/
+@mode
+@owner
+@group
+@bin bin/etherpad-go
+share/doc/pkg-readmes/${PKGSTEM}
+share/examples/etherpad-go/
+share/examples/etherpad-go/settings.json
+@mode 750
+@owner _etherpad
+@group _etherpad
+@sample ${SYSCONFDIR}/etherpad-go/
+@mode 640
+@sample ${SYSCONFDIR}/etherpad-go/settings.json
+@mode
+@owner
+@group

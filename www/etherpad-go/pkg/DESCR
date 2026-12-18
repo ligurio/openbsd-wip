@@ -1,0 +1,7 @@
+Etherpad-Go is a Go rewrite of Etherpad, a real-time collaborative
+editor.  Multiple users can edit the same pad at once, with a time
+slider, chat, import/export (including PDF, HTML and office formats),
+an HTTP API and an admin interface.
+
+The server embeds its frontend, can use SQLite, PostgreSQL or MySQL,
+and includes a set of plugins ported from the Etherpad ecosystem.

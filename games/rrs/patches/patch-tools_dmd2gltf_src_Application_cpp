@@ -1,0 +1,10 @@
+--- tools/dmd2gltf/src/Application.cpp.orig
++++ tools/dmd2gltf/src/Application.cpp
+@@ -13,6 +13,7 @@
+ #include    <map>
+ #include    <mutex>
+ #include    <set>
++#include    <sstream>
+ #include    <string>
+ #include    <thread>
+ #include    <utility>

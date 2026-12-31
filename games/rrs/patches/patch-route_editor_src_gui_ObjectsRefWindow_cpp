@@ -1,0 +1,10 @@
+--- route_editor/src/gui/ObjectsRefWindow.cpp.orig
++++ route_editor/src/gui/ObjectsRefWindow.cpp
+@@ -17,7 +17,6 @@
+     : camera(editor_ctx.camera)
+     , command_manager(editor_ctx.command_manager.get())
+     , gui_settings(editor_ctx.gui_settings)
+-    , objects_ref(editor_ctx.objects_ref)
+     , window_flags(window_flags)
+ {
+ }

@@ -1,0 +1,10 @@
+--- tools/route-transform/src/Application.cpp.orig
++++ tools/route-transform/src/Application.cpp
+@@ -5,6 +5,7 @@
+ #include    <filesystem>
+ #include    <fstream>
+ #include    <iostream>
++#include    <sstream>
+ 
+ //------------------------------------------------------------------------------
+ //

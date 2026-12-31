@@ -1,0 +1,20 @@
+Russian Railway Simulator (RRS) requires a working Vulkan device and
+driver. Check the installation with:
+
+	$ vulkaninfo --summary
+
+Run the launcher with:
+
+	$ rrs
+
+The simulator, viewer and route editor are available as rrs-simulator,
+rrs-viewer and rrs-route-editor respectively.
+
+RRS is installed read-only under ${TRUEPREFIX}/libexec/rrs. User logs,
+screenshots and modified configuration files are stored in
+$XDG_DATA_HOME/rrs (or ~/.local/share/rrs if XDG_DATA_HOME is not set).
+Locomotive add-ons from games/rrs-* install their modules and data into
+the same RRS installation directory.
+
+PDF manuals placed in the docs directory are opened with the system PDF
+viewer.

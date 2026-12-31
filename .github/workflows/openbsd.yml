@@ -20,7 +20,7 @@ env:
   # They are expanded into changed-ports.txt (port<TAB>packages) and installed
   # by build-ports.sh right before that port is built, so unrelated ports do
   # not pull in anything extra.
-  PORT_PACKAGES: '{"productivity/pimsync": "rust cargo-generate-vendor sqlite3", "games/openage": "eigen3 qt6-qtbase qt6-qtdeclarative qt6-qtmultimedia harfbuzz opus opusfile libogg png py3-cython py3-setuptools py3-mako py3-pygments py3-numpy py3-Pillow py3-lz4 py3-tomli_w", "devel/klee": "llvm%19 z3 sqlite3 py3-tabulate", "net/packetdrill": "bison python"}'
+  PORT_PACKAGES: '{"productivity/pimsync": "rust cargo-generate-vendor sqlite3", "games/openage": "eigen3 qt6-qtbase qt6-qtdeclarative qt6-qtmultimedia harfbuzz opus opusfile libogg png py3-cython py3-setuptools py3-mako py3-pygments py3-numpy py3-Pillow py3-lz4 py3-tomli_w", "devel/klee": "llvm%19 z3 sqlite3 py3-tabulate", "net/packetdrill": "bison python", "devel/sol2": "cmake ninja lua%5.4", "graphics/ktx-software": "cmake ninja bash", "graphics/vsg": "cmake ninja glslang vulkan-loader vulkan-headers spirv-headers spirv-tools", "graphics/vsgXchange": "cmake ninja assimp spirv-headers spirv-tools", "graphics/vsgImGui": "cmake ninja spirv-headers spirv-tools", "games/rrs": "cmake ninja bash qt6-qtbase qt6-qttools openal lua%5.4 xdg-utils glslang vulkan-loader vulkan-headers assimp spirv-headers spirv-tools", "games/rrs-tep70": "cmake ninja qt6-qtbase", "games/rrs-ep1m": "cmake ninja qt6-qtbase", "games/rrs-chs2t": "cmake ninja qt6-qtbase", "games/rrs-tem15": "cmake ninja qt6-qtbase"}'
 
 jobs:
   changed:
@@ -121,6 +121,13 @@ jobs:
         name: Sync VM files back
         shell: bash
         run: cpa.sh --sync-files vm-to-runner
+
+      - if: failure() && matrix.version != ''
+        name: Save ccache on failure
+        uses: actions/cache/save@v6
+        with:
+          path: ci-cache
+          key: ccache-${{ matrix.version }}-${{ matrix.architecture }}-${{ github.run_id }}
 
       - if: always() && matrix.version != ''
         name: Upload packages

@@ -1,0 +1,3 @@
+vsgImGui integrates Dear ImGui and ImPlot with VulkanSceneGraph,
+providing immediate-mode user interface rendering and event handling
+for VSG applications.

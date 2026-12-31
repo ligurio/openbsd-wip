@@ -1,0 +1,10 @@
+include/KHR/
+include/KHR/khr_df.h
+include/ktx.h
+include/ktxvulkan.h
+lib/cmake/ktx/
+lib/cmake/ktx/KtxConfig.cmake
+lib/cmake/ktx/KtxConfigVersion.cmake
+lib/cmake/ktx/KtxTargets-release.cmake
+lib/cmake/ktx/KtxTargets.cmake
+@lib lib/libktx.so.${LIBktx_VERSION}

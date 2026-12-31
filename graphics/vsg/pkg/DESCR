@@ -1,0 +1,3 @@
+VulkanSceneGraph is a modern, cross-platform scene graph built on
+Vulkan, C++17 and glTF 2.0. It provides a scene graph API, model and
+texture support, and native window creation on X11.

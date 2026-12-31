@@ -1,0 +1,18 @@
+include/vsgImGui/
+include/vsgImGui/Export.h
+include/vsgImGui/RenderImGui.h
+include/vsgImGui/SendEventsToImGui.h
+include/vsgImGui/Texture.h
+include/vsgImGui/imconfig.h
+include/vsgImGui/imgui.h
+include/vsgImGui/imgui_internal.h
+include/vsgImGui/imgui_stdlib.h
+include/vsgImGui/implot.h
+include/vsgImGui/implot_internal.h
+include/vsgImGui/imstb_textedit.h
+lib/cmake/vsgImGui/
+lib/cmake/vsgImGui/vsgImGuiConfig.cmake
+lib/cmake/vsgImGui/vsgImGuiConfigVersion.cmake
+lib/cmake/vsgImGui/vsgImGuiTargets-release.cmake
+lib/cmake/vsgImGui/vsgImGuiTargets.cmake
+@lib lib/libvsgImGui.so.${LIBvsgImGui_VERSION}

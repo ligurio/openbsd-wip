@@ -1,0 +1,3 @@
+vsgXchange provides third-party data integration for VulkanSceneGraph,
+including loaders for glTF, Assimp-supported models, KTX2 textures,
+images and fonts.

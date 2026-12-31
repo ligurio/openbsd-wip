@@ -1,0 +1,2 @@
+sol2 is a C++ library binding to Lua. It provides a simple, flexible
+and fast API for interoperating between C++ and Lua 5.1 through 5.4.

@@ -1,0 +1,23 @@
+--- simulator/vehicle/CMakeLists.txt.orig
++++ simulator/vehicle/CMakeLists.txt
+@@ -60,12 +60,10 @@
+ target_link_libraries (${TARGET} PUBLIC Journal)
+ target_link_libraries (${TARGET} PUBLIC physics)
+ 
+-#if (WIN32)
+-
+     install(TARGETS ${TARGET}
+     EXPORT ${TARGET}Targets
+     FILE_SET HEADERS DESTINATION sdk/include
+-    LIBRARY DESTINATION sdk/lib
++    LIBRARY DESTINATION lib
+     ARCHIVE DESTINATION sdk/lib
+     RUNTIME DESTINATION bin
+     INCLUDES DESTINATION sdk/include)
+@@ -86,6 +84,3 @@
+ 
+     #install(FILES ${INCLUDES} DESTINATION sdk/include)
+ 
+-#else()
+-
+-#endif()

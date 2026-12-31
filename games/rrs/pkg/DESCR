@@ -1,0 +1,8 @@
+Russian Railway Simulator (RRS) is an open-source railway simulator
+focused on Russian mainline locomotives and trains. It contains an
+original train physics engine covering longitudinal dynamics,
+wheel-rail interaction, pneumatic and electrical systems, a launcher,
+a Vulkan-based 3D viewer and a route editor.
+
+The package includes the sample KTX route experimental-polygon_v2.0 and
+the RRS SDK needed to build and load locomotive add-on modules.

@@ -1,0 +1,10 @@
+--- simulator/device/src/pneumo-hose.cpp.orig
++++ simulator/device/src/pneumo-hose.cpp
+@@ -1,6 +1,7 @@
+ #include    "pneumo-hose.h"
+ 
+ #include    "CfgReader.h"
++#include    <sstream>
+ 
+ #include    "physics.h"
+ 

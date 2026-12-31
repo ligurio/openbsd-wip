@@ -1,0 +1,23 @@
+--- viewer/IO-controller/CMakeLists.txt.orig
++++ viewer/IO-controller/CMakeLists.txt
+@@ -54,12 +54,10 @@
+ target_link_libraries (${TARGET} CfgReader)
+ target_link_libraries (${TARGET} filesystem)
+ 
+-#if (WIN32)
+-
+     install(TARGETS ${TARGET}
+     EXPORT ${TARGET}Targets
+     FILE_SET HEADERS DESTINATION sdk/include
+-    LIBRARY DESTINATION sdk/lib
++    LIBRARY DESTINATION lib
+     ARCHIVE DESTINATION sdk/lib
+     RUNTIME DESTINATION bin
+     INCLUDES DESTINATION sdk/include)
+@@ -80,6 +78,3 @@
+ 
+     #install(FILES ${INCLUDES} DESTINATION sdk/include)
+ 
+-#else()
+-
+-#endif()

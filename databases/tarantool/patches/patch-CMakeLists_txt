@@ -1,7 +1,7 @@
 Index: CMakeLists.txt
 --- CMakeLists.txt.orig
 +++ CMakeLists.txt
-@@ -847,11 +847,11 @@
+@@ -881,11 +881,11 @@
  set(TARANTOOL_BIN $<TARGET_FILE:tarantool>)
  
  add_subdirectory(extra)
